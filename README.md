@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hello. I'm Lasmi Marbun. 
+
+Currently, I am a PhD candidate at the Complexity Science Hub, within the [Collective Minds lab](https://csh.ac.at/research/research-topic/collective-minds/). My interest lies in the intersection of computational models and human behaviors. I'm a psychologist by training and keen on understanding the complexity of social dynamics by using quantitative approaches.
+
+Website: https://lasasimi.com
 
 <!--
 **lasasimi/lasasimi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
